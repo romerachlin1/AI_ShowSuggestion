@@ -1,0 +1,8 @@
+python-dotenv
+openai
+pandas
+scipy
+thefuzz
+numpy
+requests
+usearch
